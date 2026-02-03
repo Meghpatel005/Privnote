@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Product>PrivNote</Product>
+    <Title>PrivNote</Title>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>AINotebook.Core</RootNamespace>
+    <AssemblyName>AINotebook.Core</AssemblyName>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="AINotebook.Core.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Exact pins, not floating ranges: `dotnet publish -r win-x64` re-evaluates
+         this project's restore graph (its lock file was created without a RID),
+         so floats resolve to a NEWER version here than the one the App project
+         deploys from its lock — Core.dll then demands an assembly version that
+         is not shipped and the app dies at startup. -->
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="9.0.16" />
+    <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.3" />
+    <PackageReference Include="Dapper" Version="2.1.79" />
+    <PackageReference Include="PdfPig" Version="0.1.14" />
+    <PackageReference Include="AngleSharp" Version="1.5.0" />
+    <PackageReference Include="System.Numerics.Tensors" Version="9.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\..\Sources\AINotebookCore\Resources\Language\*"
+                      LogicalName="AINotebook.Core.Language.%(Filename)%(Extension)" />
+    <!-- WP7 production benchmark resources: the exact shared files, never hand-copied. -->
+    <EmbeddedResource Include="..\..\..\Sources\AINotebookCore\Resources\Benchmark\*.json"
+                      LogicalName="AINotebook.Benchmark.%(Filename)%(Extension)" />
+  </ItemGroup>
+
+</Project>

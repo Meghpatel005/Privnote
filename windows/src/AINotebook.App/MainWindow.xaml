@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="AINotebook.App.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Mica behind the whole window; the sidebar is transparent over it and the main area is a
+         Bg card (spec §2.1 / §4). Without Mica support the root falls back to BgSidebar. -->
+    <Window.SystemBackdrop>
+        <MicaBackdrop />
+    </Window.SystemBackdrop>
+    <Grid x:Name="RootGrid" Background="Transparent">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <!-- Content extends into the title bar; this strip is the drag region. -->
+        <Grid x:Name="AppTitleBar" Grid.Row="0" Height="{StaticResource Space32}" Padding="16,0,0,0">
+            <TextBlock x:Name="AppTitleText" Style="{StaticResource TextCaption}"
+                       Foreground="{ThemeResource Text2Brush}" VerticalAlignment="Center" />
+        </Grid>
+        <Grid x:Name="RootHost" Grid.Row="1" />
+    </Grid>
+</Window>
