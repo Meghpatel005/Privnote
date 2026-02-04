@@ -1,0 +1,48 @@
+name: Core CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11   # v4.1.1
+
+      - name: Show Swift version
+        run: swift --version
+
+      - name: Build
+        run: swift build -c debug
+
+      - name: Test
+        run: swift test --parallel
+
+  privacy-grep:
+    runs-on: macos-15
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11   # v4.1.1
+
+      - name: Forbid URLSession in AINotebookCore except OllamaClient, WebExtractor and Providers/
+        # OllamaClient, WebExtractor, and the provider adapters under
+        # Providers/ are the only Core files allowed to talk to the network.
+        # Every other Core file must stay offline.
+        run: |
+          OFFENDERS=$(grep -rl --include='*.swift' 'URLSession' Sources/AINotebookCore/ | grep -v -e '/OllamaClient.swift$' -e '/WebExtractor.swift$' -e '/Providers/' || true)
+          if [ -n "$OFFENDERS" ]; then
+            echo "::error::URLSession found outside OllamaClient.swift, WebExtractor.swift and Providers/:"
+            echo "$OFFENDERS"
+            exit 1
+          fi
+          echo "OK: URLSession only present in OllamaClient.swift, WebExtractor.swift and Providers/."
+
+      - name: UI string parity (macOS AppText ↔ Windows resw en-US/cs-CZ)
+        # Intentional differences are allowlisted with a reason in tools/ui/strings-parity-allowlist.txt.
+        run: python3 tools/ui/check_strings_parity.py
