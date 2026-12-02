@@ -1,0 +1,9 @@
+[0/1] Planning build
+Building for debugging...
+[0/3] Write swift-version--58304C5D6DBC2206.txt
+[2/4] Emitting module AINotebookCore
+[3/5] Emitting module RetrievalEvalRunner
+Build of product 'privnote-eval' complete! (2.53s)
+real 11.29
+user 11.81
+sys 2.76

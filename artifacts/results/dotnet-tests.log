@@ -1,0 +1,9 @@
+  AINotebook.Core -> /Users/meghpatel/Desktop/LOCAL_NOTEBOOK/AI-notebook/windows/src/AINotebook.Core/bin/Release/net10.0/AINotebook.Core.dll
+  AINotebook.Core.Tests -> /Users/meghpatel/Desktop/LOCAL_NOTEBOOK/AI-notebook/windows/tests/AINotebook.Core.Tests/bin/Release/net10.0/AINotebook.Core.Tests.dll
+Test run for /Users/meghpatel/Desktop/LOCAL_NOTEBOOK/AI-notebook/windows/tests/AINotebook.Core.Tests/bin/Release/net10.0/AINotebook.Core.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:  1222, Skipped:     0, Total:  1222, Duration: 58 s - AINotebook.Core.Tests.dll (net10.0)
+real 59.23
+user 49.86
+sys 4.11

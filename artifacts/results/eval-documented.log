@@ -1,0 +1,31 @@
+corpus:   12 documents from /Users/meghpatel/Desktop/LOCAL_NOTEBOOK/AI-notebook/eval/corpus
+queries:  30 from queries.json
+embedder: nl (apple-nl-sentence)
+
+ingested: 48 chunks
+embedded: 48 chunks
+
+  recall@8  (fetch 8)   = 0.967   <- production pipeline
+  recall@8  (fetch 24)  = 0.900   <- wider window, same cut
+  recall@24 (fetch 24)  = 1.000   <- candidate-pool ceiling
+
+  wide-fetch gain      = -0.067  (free — no reranker needed)
+  reranker headroom    = 0.100  (ceiling minus wide-fetch cut)
+
+  gold below the cut but inside the pool: 3/30
+  gold missing from the pool entirely:    0/30
+
+  cut sweep (fetch 24) — what widening the cut alone would buy:
+    recall@4	= 0.833
+    recall@8	= 0.900
+    recall@12	= 0.933
+    recall@16	= 1.000
+    recall@20	= 1.000
+    recall@24	= 1.000
+
+  retrieved but ranked too low (a reranker could plausibly help these):
+    - rank 10: Why does day-old bread seem fresh again for a while after warming it?
+    - rank 14: Changing where we draw our water caused a lead problem. Why?
+    - rank 15: What does making the cable hang deeper cost me elsewhere in the structure?
+
+wrote docs/eval/retrieval-recall-nl.md

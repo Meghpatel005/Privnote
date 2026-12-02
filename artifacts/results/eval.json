@@ -1,0 +1,302 @@
+[
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "coffee-roasting#0",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "How long will green coffee keep in the warehouse before it goes flat and loses sweetness?",
+    "queryId" : "q001",
+    "retrievedRank" : 1
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "coffee-roasting#2",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "What proportion of a roast should happen after the beans crack, for filter?",
+    "queryId" : "q002",
+    "retrievedRank" : 2
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "coffee-roasting#3",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "Why does espresso need a longer rest after roasting than brewed coffee?",
+    "queryId" : "q003",
+    "retrievedRank" : 1
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "beekeeping#1",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "My hive has already built queen cells. What is the best response now?",
+    "queryId" : "q004",
+    "retrievedRank" : 2
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "beekeeping#2",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "How do I quantify the parasite load and when is treatment justified?",
+    "queryId" : "q005",
+    "retrievedRank" : 4
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "beekeeping#2",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "Why would a colony die of hunger when there is still food in the box?",
+    "queryId" : "q006",
+    "retrievedRank" : 3
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "suspension-bridges#1",
+    "fetchK" : 24,
+    "hit" : false,
+    "k" : 8,
+    "query" : "What does making the cable hang deeper cost me elsewhere in the structure?",
+    "queryId" : "q007",
+    "retrievedRank" : 15
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "suspension-bridges#1",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "If the 1940 collapse was not the wind matching a natural frequency, what was it?",
+    "queryId" : "q008",
+    "retrievedRank" : 1
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "suspension-bridges#3",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "How is rusting inside the main cable prevented on a modern span?",
+    "queryId" : "q009",
+    "retrievedRank" : 1
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "volcanology#0",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "Why does some molten rock pour out quietly while other magma detonates?",
+    "queryId" : "q010",
+    "retrievedRank" : 1
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "volcanology#1",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "What actually causes most of the deaths in a large explosive eruption?",
+    "queryId" : "q011",
+    "retrievedRank" : 2
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "volcanology#3",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "Which volcanic threat can arrive with no eruption happening at all?",
+    "queryId" : "q012",
+    "retrievedRank" : 2
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "vaccine-cold-chain#0",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "Can a vaccine be destroyed by being kept too cold rather than too warm?",
+    "queryId" : "q013",
+    "retrievedRank" : 3
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "vaccine-cold-chain#0",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "Why can't I take coolant packs straight from the freezer and pack them?",
+    "queryId" : "q014",
+    "retrievedRank" : 3
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "vaccine-cold-chain#2",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "The alarm logged an out-of-range reading overnight. Do I discard the stock?",
+    "queryId" : "q015",
+    "retrievedRank" : 1
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "radio-astronomy#0",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "Why is a big dish still so blurry compared with a small optical telescope?",
+    "queryId" : "q016",
+    "retrievedRank" : 3
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "radio-astronomy#2",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "How is a usable picture recovered when the array only samples part of the plane?",
+    "queryId" : "q017",
+    "retrievedRank" : 1
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "sourdough-fermentation#1",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "How do I make my loaf taste sharper and more vinegary rather than mild?",
+    "queryId" : "q018",
+    "retrievedRank" : 2
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "sourdough-fermentation#2",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "Why is following the timing in a bread recipe unreliable in my kitchen?",
+    "queryId" : "q019",
+    "retrievedRank" : 1
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "sourdough-fermentation#3",
+    "fetchK" : 24,
+    "hit" : false,
+    "k" : 8,
+    "query" : "Why does day-old bread seem fresh again for a while after warming it?",
+    "queryId" : "q020",
+    "retrievedRank" : 10
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "water-treatment#0",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "How are suspended particles removed when they are far too small to settle out?",
+    "queryId" : "q021",
+    "retrievedRank" : 4
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "water-treatment#3",
+    "fetchK" : 24,
+    "hit" : false,
+    "k" : 8,
+    "query" : "Changing where we draw our water caused a lead problem. Why?",
+    "queryId" : "q022",
+    "retrievedRank" : 14
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "typography-history#0",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "Why do two typefaces set at the same nominal size look so different in scale?",
+    "queryId" : "q023",
+    "retrievedRank" : 1
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "typography-history#3",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "Why do paragraphs from TeX look more evenly spaced than from a browser?",
+    "queryId" : "q024",
+    "retrievedRank" : 1
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "celestial-navigation#0",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "Why was working out east-west position at sea so much harder than north-south?",
+    "queryId" : "q025",
+    "retrievedRank" : 7
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "celestial-navigation#2",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "How does a measured star altitude become a line drawn on the chart?",
+    "queryId" : "q026",
+    "retrievedRank" : 1
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "lithium-batteries#2",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "Why is it harmful to charge a battery quickly when it is cold?",
+    "queryId" : "q027",
+    "retrievedRank" : 4
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "lithium-batteries#1",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "Why can't the remaining charge be judged from terminal voltage on LFP cells?",
+    "queryId" : "q028",
+    "retrievedRank" : 3
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "forest-fire-ecology#0",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "What allows a fire burning along the ground to get up into the treetops?",
+    "queryId" : "q029",
+    "retrievedRank" : 5
+  },
+  {
+    "embedderMode" : "nl",
+    "expectedChunk" : "forest-fire-ecology#3",
+    "fetchK" : 24,
+    "hit" : true,
+    "k" : 8,
+    "query" : "What is the main risk to people downstream once the flames are out?",
+    "queryId" : "q030",
+    "retrievedRank" : 2
+  }
+]
