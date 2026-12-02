@@ -1,0 +1,1319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata"><xsd:complexType><xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" /></xsd:sequence><xsd:attribute name="name" use="required" type="xsd:string" /><xsd:attribute name="type" type="xsd:string" /><xsd:attribute name="mimetype" type="xsd:string" /><xsd:attribute ref="xml:space" /></xsd:complexType></xsd:element>
+          <xsd:element name="assembly"><xsd:complexType><xsd:attribute name="alias" type="xsd:string" /><xsd:attribute name="name" type="xsd:string" /></xsd:complexType></xsd:element>
+          <xsd:element name="data"><xsd:complexType><xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /><xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" /></xsd:sequence><xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" /><xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" /><xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" /><xsd:attribute ref="xml:space" /></xsd:complexType></xsd:element>
+          <xsd:element name="resheader"><xsd:complexType><xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /></xsd:sequence><xsd:attribute name="name" type="xsd:string" use="required" /></xsd:complexType></xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="appName" xml:space="preserve">
+    <value>PrivNote</value>
+  </data>
+  <data name="settings" xml:space="preserve">
+    <value>Nastavení</value>
+  </data>
+  <data name="language" xml:space="preserve">
+    <value>Jazyk</value>
+  </data>
+  <data name="version" xml:space="preserve">
+    <value>Verze</value>
+  </data>
+  <data name="notebooks" xml:space="preserve">
+    <value>Notebooky</value>
+  </data>
+  <data name="sources" xml:space="preserve">
+    <value>Zdroje</value>
+  </data>
+  <data name="chat" xml:space="preserve">
+    <value>Chat</value>
+  </data>
+  <data name="notes" xml:space="preserve">
+    <value>Poznámky</value>
+  </data>
+  <data name="transformations" xml:space="preserve">
+    <value>Transformace</value>
+  </data>
+  <data name="noNotebookSelected" xml:space="preserve">
+    <value>Žádný notebook není vybrán</value>
+  </data>
+  <data name="createNotebook" xml:space="preserve">
+    <value>Vytvořit notebook</value>
+  </data>
+  <data name="renameNotebook" xml:space="preserve">
+    <value>Přejmenovat notebook</value>
+  </data>
+  <data name="deleteNotebook" xml:space="preserve">
+    <value>Smazat notebook</value>
+  </data>
+  <data name="notebookName" xml:space="preserve">
+    <value>Název notebooku</value>
+  </data>
+  <data name="notebookDescription" xml:space="preserve">
+    <value>Popis (volitelný)</value>
+  </data>
+  <data name="cancel" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="create" xml:space="preserve">
+    <value>Vytvořit</value>
+  </data>
+  <data name="save" xml:space="preserve">
+    <value>Uložit</value>
+  </data>
+  <data name="delete" xml:space="preserve">
+    <value>Smazat</value>
+  </data>
+  <data name="confirmDeleteNotebook" xml:space="preserve">
+    <value>Opravdu smazat tento notebook? Akci nelze vrátit zpět.</value>
+  </data>
+  <data name="cannotBeEmpty" xml:space="preserve">
+    <value>Název nesmí být prázdný.</value>
+  </data>
+  <data name="welcome" xml:space="preserve">
+    <value>Vítejte</value>
+  </data>
+  <data name="welcomeBody" xml:space="preserve">
+    <value>PrivNote udržuje vše lokálně. K AI použijeme Ollamu spuštěnou na vašem počítači.</value>
+  </data>
+  <data name="continueLabel" xml:space="preserve">
+    <value>Pokračovat</value>
+  </data>
+  <data name="onboardingDetectTitle" xml:space="preserve">
+    <value>Kontrola Ollamy</value>
+  </data>
+  <data name="onboardingDetectBody" xml:space="preserve">
+    <value>Hledáme spuštěnou Ollamu na vašem počítači.</value>
+  </data>
+  <data name="onboardingDetectChecking" xml:space="preserve">
+    <value>Hledám…</value>
+  </data>
+  <data name="onboardingDetectFound" xml:space="preserve">
+    <value>Ollama běží.</value>
+  </data>
+  <data name="openOllamaDownload" xml:space="preserve">
+    <value>Otevřít stránku ke stažení</value>
+  </data>
+  <data name="onboardingDetectWaiting" xml:space="preserve">
+    <value>Čekám, až se Ollama spustí…</value>
+  </data>
+  <data name="onboardingPickModelsTitle" xml:space="preserve">
+    <value>Vyberte modely</value>
+  </data>
+  <data name="onboardingPickModelsBody" xml:space="preserve">
+    <value>Výchozí hodnoty vyhovují většině uživatelů. Změnit je můžete později v Nastavení.</value>
+  </data>
+  <data name="chatModel" xml:space="preserve">
+    <value>Model pro chat</value>
+  </data>
+  <data name="embeddingModel" xml:space="preserve">
+    <value>Model pro embeddingy</value>
+  </data>
+  <data name="onboardingPullTitle" xml:space="preserve">
+    <value>Stahuji modely</value>
+  </data>
+  <data name="onboardingPullBody" xml:space="preserve">
+    <value>Tohle je jednorázové stažení. Nechte aplikaci spuštěnou.</value>
+  </data>
+  <data name="onboardingPullingChat" xml:space="preserve">
+    <value>Model pro chat</value>
+  </data>
+  <data name="onboardingPullingEmbedding" xml:space="preserve">
+    <value>Model pro embeddingy</value>
+  </data>
+  <data name="onboardingDoneTitle" xml:space="preserve">
+    <value>Hotovo</value>
+  </data>
+  <data name="onboardingDoneBody" xml:space="preserve">
+    <value>Teď můžete vytvořit svůj první notebook.</value>
+  </data>
+  <data name="ollamaUnreachable" xml:space="preserve">
+    <value>Nelze se připojit k Ollamě. Je spuštěná?</value>
+  </data>
+  <data name="startUsingApp" xml:space="preserve">
+    <value>Začít používat aplikaci</value>
+  </data>
+  <data name="addSourceButton" xml:space="preserve">
+    <value>Přidat zdroj</value>
+  </data>
+  <data name="addSourceSheetTitle" xml:space="preserve">
+    <value>Přidat zdroj</value>
+  </data>
+  <data name="addSourceFromFile" xml:space="preserve">
+    <value>Ze souboru…</value>
+  </data>
+  <data name="addSourceFromURL" xml:space="preserve">
+    <value>Z URL adresy</value>
+  </data>
+  <data name="addSourceFromText" xml:space="preserve">
+    <value>Vložit text</value>
+  </data>
+  <data name="addSourceURLPlaceholder" xml:space="preserve">
+    <value>https://example.com/clanek</value>
+  </data>
+  <data name="addSourceTitlePlaceholder" xml:space="preserve">
+    <value>Název</value>
+  </data>
+  <data name="addSourceTextPlaceholder" xml:space="preserve">
+    <value>Vložte obsah sem</value>
+  </data>
+  <data name="addSourceConfirm" xml:space="preserve">
+    <value>Přidat</value>
+  </data>
+  <data name="cancelButton" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="sourceStatusPending" xml:space="preserve">
+    <value>Čeká</value>
+  </data>
+  <data name="sourceStatusChunking" xml:space="preserve">
+    <value>Zpracovává se</value>
+  </data>
+  <data name="sourceStatusReady" xml:space="preserve">
+    <value>Hotovo</value>
+  </data>
+  <data name="sourceStatusError" xml:space="preserve">
+    <value>Chyba</value>
+  </data>
+  <data name="noSourcesEmptyState" xml:space="preserve">
+    <value>Zatím žádné zdroje. Přidejte první, abyste mohli začít.</value>
+  </data>
+  <data name="deleteSourceConfirm" xml:space="preserve">
+    <value>Smazat tento zdroj?</value>
+  </data>
+  <data name="deleteButton" xml:space="preserve">
+    <value>Smazat</value>
+  </data>
+  <data name="indexingInProgress" xml:space="preserve">
+    <value>Indexuji {0}…</value>
+  </data>
+  <data name="indexingProgressFormat" xml:space="preserve">
+    <value>{0} / {1} částí</value>
+  </data>
+  <data name="indexingComplete" xml:space="preserve">
+    <value>Indexováno</value>
+  </data>
+  <data name="indexingError" xml:space="preserve">
+    <value>Chyba při indexaci</value>
+  </data>
+  <data name="indexingPaused" xml:space="preserve">
+    <value>Indexace pozastavena</value>
+  </data>
+  <data name="indexingIdle" xml:space="preserve">
+    <value>Nečinné</value>
+  </data>
+  <data name="chatNewSessionTitle" xml:space="preserve">
+    <value>Nový chat</value>
+  </data>
+  <data name="chatInputPlaceholder" xml:space="preserve">
+    <value>Zeptej se na cokoli ze svých zdrojů…</value>
+  </data>
+  <data name="chatSendButton" xml:space="preserve">
+    <value>Odeslat</value>
+  </data>
+  <data name="chatCitationsSectionTitle" xml:space="preserve">
+    <value>Citace</value>
+  </data>
+  <data name="chatNoCitationsForMessage" xml:space="preserve">
+    <value>Žádné citace</value>
+  </data>
+  <data name="chatRegenerateButton" xml:space="preserve">
+    <value>Znovu vygenerovat</value>
+  </data>
+  <data name="chatNewSessionButton" xml:space="preserve">
+    <value>Nová konverzace</value>
+  </data>
+  <data name="chatDeleteSessionButton" xml:space="preserve">
+    <value>Smazat konverzaci</value>
+  </data>
+  <data name="chatSaveAsNoteButton" xml:space="preserve">
+    <value>Uložit jako poznámku</value>
+  </data>
+  <data name="notesEmptyState" xml:space="preserve">
+    <value>Zatím žádné poznámky. Vytvořte ji nebo uložte z chatu.</value>
+  </data>
+  <data name="notesNewButton" xml:space="preserve">
+    <value>Nová poznámka</value>
+  </data>
+  <data name="noteUntitled" xml:space="preserve">
+    <value>Bez názvu</value>
+  </data>
+  <data name="noteTitlePlaceholder" xml:space="preserve">
+    <value>Název</value>
+  </data>
+  <data name="noteBodyPlaceholder" xml:space="preserve">
+    <value>Zde pište Markdown…</value>
+  </data>
+  <data name="noteOriginManual" xml:space="preserve">
+    <value>Ruční</value>
+  </data>
+  <data name="noteOriginChat" xml:space="preserve">
+    <value>Z chatu</value>
+  </data>
+  <data name="noteOriginTransformation" xml:space="preserve">
+    <value>Z transformace</value>
+  </data>
+  <data name="transformationsSectionTitle" xml:space="preserve">
+    <value>Transformace</value>
+  </data>
+  <data name="transformationPickerLabel" xml:space="preserve">
+    <value>Transformace</value>
+  </data>
+  <data name="transformationSourcePickerLabel" xml:space="preserve">
+    <value>Zdroj</value>
+  </data>
+  <data name="transformationRunButton" xml:space="preserve">
+    <value>Spustit</value>
+  </data>
+  <data name="transformationRunningStatus" xml:space="preserve">
+    <value>Probíhá…</value>
+  </data>
+  <data name="transformationEditorTitle" xml:space="preserve">
+    <value>Vlastní transformace</value>
+  </data>
+  <data name="transformationEditorNew" xml:space="preserve">
+    <value>Nový</value>
+  </data>
+  <data name="transformationEditorDelete" xml:space="preserve">
+    <value>Smazat</value>
+  </data>
+  <data name="transformationEditorNamePlaceholder" xml:space="preserve">
+    <value>Název šablony</value>
+  </data>
+  <data name="transformationEditorTemplatePlaceholder" xml:space="preserve">
+    <value>Šablona promptu (použijte {{source_text}})</value>
+  </data>
+  <data name="reembedButton" xml:space="preserve">
+    <value>Přeindexovat všechny zdroje</value>
+  </data>
+  <data name="reembedConfirm" xml:space="preserve">
+    <value>Smaže stávající vektory a přepočte je aktuálním modelem. Pokračovat?</value>
+  </data>
+  <data name="reembedConfirmYes" xml:space="preserve">
+    <value>Přeindexovat</value>
+  </data>
+  <data name="currentModelLabel" xml:space="preserve">
+    <value>Aktuální model</value>
+  </data>
+  <data name="manageModelsButton" xml:space="preserve">
+    <value>Spravovat modely…</value>
+  </data>
+  <data name="manageModelsTitle" xml:space="preserve">
+    <value>Nainstalované Ollama modely</value>
+  </data>
+  <data name="manageModelsPullPlaceholder" xml:space="preserve">
+    <value>Stáhnout model (např. mistral:7b)</value>
+  </data>
+  <data name="manageModelsPullButton" xml:space="preserve">
+    <value>Stáhnout</value>
+  </data>
+  <data name="manageModelsRefreshButton" xml:space="preserve">
+    <value>Obnovit seznam</value>
+  </data>
+  <data name="manageModelsDeleteTitle" xml:space="preserve">
+    <value>Smazat model?</value>
+  </data>
+  <data name="manageModelsDeleteConfirm" xml:space="preserve">
+    <value>Smazat tento model? Tuto akci nelze vrátit zpět.</value>
+  </data>
+  <data name="chatModelPickerLabel" xml:space="preserve">
+    <value>Chatovací model</value>
+  </data>
+  <data name="embeddingModelPickerLabel" xml:space="preserve">
+    <value>Model pro vektorizaci</value>
+  </data>
+  <data name="openNoteFromCitation" xml:space="preserve">
+    <value>Otevřít poznámku</value>
+  </data>
+  <data name="notesChatPanelTitle" xml:space="preserve">
+    <value>Chat</value>
+  </data>
+  <data name="notesChatPanelEmpty" xml:space="preserve">
+    <value>Zeptej se na něco z tohoto notebooku…</value>
+  </data>
+  <data name="notesChatCurrentNoteHint" xml:space="preserve">
+    <value>Aktuální poznámka přidána jako kontext</value>
+  </data>
+  <data name="editorStatusSaved" xml:space="preserve">
+    <value>Uloženo</value>
+  </data>
+  <data name="editorStatusSaving" xml:space="preserve">
+    <value>Ukládám…</value>
+  </data>
+  <data name="editorStatusUnsaved" xml:space="preserve">
+    <value>Neuložené změny</value>
+  </data>
+  <data name="editorStatusError" xml:space="preserve">
+    <value>Uložení selhalo</value>
+  </data>
+  <data name="editorFailedToLoad" xml:space="preserve">
+    <value>Editor se nepodařilo načíst. Otevřete poznámku znovu.</value>
+  </data>
+  <data name="attachmentBrokenLink" xml:space="preserve">
+    <value>Příloha chybí</value>
+  </data>
+  <data name="attachmentSaveFailed" xml:space="preserve">
+    <value>Nepodařilo se uložit přílohu</value>
+  </data>
+  <data name="attachmentOpenButton" xml:space="preserve">
+    <value>Otevřít</value>
+  </data>
+  <data name="historyButton" xml:space="preserve">
+    <value>Historie</value>
+  </data>
+  <data name="historySheetTitle" xml:space="preserve">
+    <value>Historie verzí</value>
+  </data>
+  <data name="historyEmpty" xml:space="preserve">
+    <value>Žádné dřívější verze.</value>
+  </data>
+  <data name="historyRestoreButton" xml:space="preserve">
+    <value>Obnovit tuto verzi</value>
+  </data>
+  <data name="historyReasonAutosave" xml:space="preserve">
+    <value>Auto-uložení</value>
+  </data>
+  <data name="historyReasonRestore" xml:space="preserve">
+    <value>Obnoveno</value>
+  </data>
+  <data name="aiToolsSectionTitle" xml:space="preserve">
+    <value>AI nástroje</value>
+  </data>
+  <data name="aiToolsScopeAllSources" xml:space="preserve">
+    <value>Všechny zdroje</value>
+  </data>
+  <data name="aiToolsScopeHint" xml:space="preserve">
+    <value>Zdroj = jedna položka · Notebook = vše dohromady · Všechny zdroje = poznámka na každý zdroj</value>
+  </data>
+  <data name="aiToolsPreviewButton" xml:space="preserve">
+    <value>Náhled promptu</value>
+  </data>
+  <data name="aiToolsResultSavedFormat" xml:space="preserve">
+    <value>Uloženo jako poznámka: {0}</value>
+  </data>
+  <data name="aiToolsOpenNoteButton" xml:space="preserve">
+    <value>Otevřít poznámku</value>
+  </data>
+  <data name="aiToolsRunningFormat" xml:space="preserve">
+    <value>Probíhá {0} / {1}…</value>
+  </data>
+  <data name="aiToolsBatchSavedFormat" xml:space="preserve">
+    <value>Uloženo {0} poznámek</value>
+  </data>
+  <data name="aiToolsPromptPreviewTitle" xml:space="preserve">
+    <value>Náhled promptu</value>
+  </data>
+  <data name="aiToolsHistoryEmpty" xml:space="preserve">
+    <value>Zatím žádné spuštění.</value>
+  </data>
+  <data name="aiToolsHistoryTitle" xml:space="preserve">
+    <value>Historie spuštění</value>
+  </data>
+  <data name="aiToolsDescriptionPlaceholder" xml:space="preserve">
+    <value>Krátký popis (zobrazí se pod názvem šablony)</value>
+  </data>
+  <data name="sourceSummaryLabel" xml:space="preserve">
+    <value>Shrnutí</value>
+  </data>
+  <data name="sourceSummarizeButton" xml:space="preserve">
+    <value>Shrnout</value>
+  </data>
+  <data name="sourceSummarizingStatus" xml:space="preserve">
+    <value>Shrnuji…</value>
+  </data>
+  <data name="chatScopeButton" xml:space="preserve">
+    <value>Zdroje</value>
+  </data>
+  <data name="chatScopeAllSources" xml:space="preserve">
+    <value>Všechny zdroje</value>
+  </data>
+  <data name="chatScopeTitle" xml:space="preserve">
+    <value>Omezit chat na zdroje</value>
+  </data>
+  <data name="providersSectionTitle" xml:space="preserve">
+    <value>AI Poskytovatelé</value>
+  </data>
+  <data name="addProviderButton" xml:space="preserve">
+    <value>Přidat poskytovatele</value>
+  </data>
+  <data name="addProviderTitle" xml:space="preserve">
+    <value>Přidat AI poskytovatele</value>
+  </data>
+  <data name="editProviderTitle" xml:space="preserve">
+    <value>Upravit AI poskytovatele</value>
+  </data>
+  <data name="providerTypeLabel" xml:space="preserve">
+    <value>Typ</value>
+  </data>
+  <data name="providerNameLabel" xml:space="preserve">
+    <value>Název</value>
+  </data>
+  <data name="providerUrlLabel" xml:space="preserve">
+    <value>Základní URL</value>
+  </data>
+  <data name="providerApiKeyLabel" xml:space="preserve">
+    <value>API klíč</value>
+  </data>
+  <data name="providerApiKeyPlaceholder" xml:space="preserve">
+    <value>Vložte klíč…</value>
+  </data>
+  <data name="providerTestButton" xml:space="preserve">
+    <value>Otestovat připojení</value>
+  </data>
+  <data name="providerTestSuccess" xml:space="preserve">
+    <value>Připojeno</value>
+  </data>
+  <data name="providerDeleteTitle" xml:space="preserve">
+    <value>Odebrat poskytovatele?</value>
+  </data>
+  <data name="providerDeleteConfirm" xml:space="preserve">
+    <value>Tento poskytovatel a jeho uložený API klíč budou trvale odstraněny.</value>
+  </data>
+  <data name="privacyGateTitle" xml:space="preserve">
+    <value>Cloudový AI poskytovatel</value>
+  </data>
+  <data name="privacyGateBody" xml:space="preserve">
+    <value>Dotazy a obsah poznámek budou odesílány na servery tohoto poskytovatele. Aktivujte pouze tehdy, pokud mu důvěřujete a přijímáte jeho zásady ochrany soukromí.</value>
+  </data>
+  <data name="privacyGateAcknowledge" xml:space="preserve">
+    <value>Rozumím</value>
+  </data>
+  <data name="errorConsentRequired" xml:space="preserve">
+    <value>Provider není povolen — potvrďte sdílení dat v Nastavení</value>
+  </data>
+  <data name="chatProviderPickerLabel" xml:space="preserve">
+    <value>Poskytovatel chatu</value>
+  </data>
+  <data name="embeddingProviderPickerLabel" xml:space="preserve">
+    <value>Poskytovatel embeddingů</value>
+  </data>
+  <data name="sourcePreviewTitle" xml:space="preserve">
+    <value>Náhled zdroje</value>
+  </data>
+  <data name="sourcePreviewChunksLabel" xml:space="preserve">
+    <value>Extrahovaný obsah</value>
+  </data>
+  <data name="sourcePreviewNoContent" xml:space="preserve">
+    <value>Žádný obsah</value>
+  </data>
+  <data name="sourcePreviewButton" xml:space="preserve">
+    <value>Náhled</value>
+  </data>
+  <data name="exportNoteMarkdown" xml:space="preserve">
+    <value>Exportovat jako Markdown</value>
+  </data>
+  <data name="exportNotePdf" xml:space="preserve">
+    <value>Exportovat jako PDF</value>
+  </data>
+  <data name="exportNotebookButton" xml:space="preserve">
+    <value>Exportovat notebook</value>
+  </data>
+  <data name="exportNotebookZip" xml:space="preserve">
+    <value>Exportovat jako ZIP</value>
+  </data>
+  <data name="backupButton" xml:space="preserve">
+    <value>Zálohovat databázi</value>
+  </data>
+  <data name="backupRestoreButton" xml:space="preserve">
+    <value>Obnovit zálohu</value>
+  </data>
+  <data name="backupRestoreConfirm" xml:space="preserve">
+    <value>Obnovení nahradí aktuální databázi. Pokračovat?</value>
+  </data>
+  <data name="exportSuccess" xml:space="preserve">
+    <value>Export dokončen</value>
+  </data>
+  <data name="globalSearchTitle" xml:space="preserve">
+    <value>Hledat</value>
+  </data>
+  <data name="globalSearchPlaceholder" xml:space="preserve">
+    <value>Hledat poznámky a zdroje…</value>
+  </data>
+  <data name="globalSearchEmpty" xml:space="preserve">
+    <value>Žádné výsledky</value>
+  </data>
+  <data name="globalSearchSectionNotes" xml:space="preserve">
+    <value>Poznámky</value>
+  </data>
+  <data name="globalSearchSectionSources" xml:space="preserve">
+    <value>Zdroje</value>
+  </data>
+  <data name="bulkSelectButton" xml:space="preserve">
+    <value>Vybrat</value>
+  </data>
+  <data name="bulkDeleteSelectedButton" xml:space="preserve">
+    <value>Smazat vybrané</value>
+  </data>
+  <data name="bulkDeleteConfirmFormat" xml:space="preserve">
+    <value>Smazat {0} položek? Tuto akci nelze vrátit.</value>
+  </data>
+  <data name="bulkSummarizeSelectedButton" xml:space="preserve">
+    <value>Shrnout vybrané</value>
+  </data>
+  <data name="tagsSectionTitle" xml:space="preserve">
+    <value>Štítky</value>
+  </data>
+  <data name="addTagButton" xml:space="preserve">
+    <value>Přidat štítek</value>
+  </data>
+  <data name="tagNamePlaceholder" xml:space="preserve">
+    <value>Název štítku</value>
+  </data>
+  <data name="filterByTagLabel" xml:space="preserve">
+    <value>Filtrovat dle štítku</value>
+  </data>
+  <data name="allTagsOption" xml:space="preserve">
+    <value>Vše</value>
+  </data>
+  <data name="deleteTagTitle" xml:space="preserve">
+    <value>Odebrat štítek?</value>
+  </data>
+  <data name="notebookInstructionsLabel" xml:space="preserve">
+    <value>Vlastní AI instrukce</value>
+  </data>
+  <data name="notebookInstructionsPlaceholder" xml:space="preserve">
+    <value>Instrukce vložené do každého chatu a transformace v tomto notebooku…</value>
+  </data>
+  <data name="sourceSetsSectionTitle" xml:space="preserve">
+    <value>Sady zdrojů</value>
+  </data>
+  <data name="addSourceSetButton" xml:space="preserve">
+    <value>Přidat sadu</value>
+  </data>
+  <data name="sourceSetNamePlaceholder" xml:space="preserve">
+    <value>Název sady</value>
+  </data>
+  <data name="deleteSourceSetTitle" xml:space="preserve">
+    <value>Smazat sadu?</value>
+  </data>
+  <data name="chatEditButton" xml:space="preserve">
+    <value>Upravit</value>
+  </data>
+  <data name="citationPanelTitle" xml:space="preserve">
+    <value>Citace</value>
+  </data>
+  <data name="citationPanelEmpty" xml:space="preserve">
+    <value>Tato zpráva nemá citace</value>
+  </data>
+  <data name="personaMenu" xml:space="preserve">
+    <value>Persona</value>
+  </data>
+  <data name="personaNew" xml:space="preserve">
+    <value>Nová persona…</value>
+  </data>
+  <data name="personaNamePlaceholder" xml:space="preserve">
+    <value>Název persony</value>
+  </data>
+  <data name="personaInstructionsPlaceholder" xml:space="preserve">
+    <value>Instrukce pro tuto personu</value>
+  </data>
+  <data name="contextualEnrichmentLabel" xml:space="preserve">
+    <value>Kontextuální obohacení</value>
+  </data>
+  <data name="contextualEnrichmentHint" xml:space="preserve">
+    <value>Přidá kontext dokumentu do každého chunku před embeddingem (pomalejší)</value>
+  </data>
+  <data name="folderWatchButton" xml:space="preserve">
+    <value>Sledovat složku</value>
+  </data>
+  <data name="folderWatchActiveLabel" xml:space="preserve">
+    <value>Sledováno</value>
+  </data>
+  <data name="urlRefreshButton" xml:space="preserve">
+    <value>Obnovit</value>
+  </data>
+  <data name="urlRefreshingStatus" xml:space="preserve">
+    <value>Obnovovám…</value>
+  </data>
+  <data name="webSearchResultsTitle" xml:space="preserve">
+    <value>Výsledky z webu</value>
+  </data>
+  <data name="webSearchEmpty" xml:space="preserve">
+    <value>Žádné výsledky z webu</value>
+  </data>
+  <data name="updateBannerTitle" xml:space="preserve">
+    <value>Je k dispozici nová verze ({0}).</value>
+  </data>
+  <data name="updateDownloadButton" xml:space="preserve">
+    <value>Stáhnout</value>
+  </data>
+  <data name="updateLaterButton" xml:space="preserve">
+    <value>Později</value>
+  </data>
+  <data name="updateAutoCheckToggle" xml:space="preserve">
+    <value>Automaticky kontrolovat aktualizace</value>
+  </data>
+  <data name="updateCheckNowButton" xml:space="preserve">
+    <value>Zkontrolovat aktualizace</value>
+  </data>
+  <data name="updateStatusChecking" xml:space="preserve">
+    <value>Kontroluji…</value>
+  </data>
+  <data name="updateStatusUpToDate" xml:space="preserve">
+    <value>Máte aktuální verzi</value>
+  </data>
+  <data name="updateStatusAvailable" xml:space="preserve">
+    <value>Dostupná aktualizace ({0})</value>
+  </data>
+  <data name="updateStatusFailed" xml:space="preserve">
+    <value>Kontrola aktualizací se nezdařila.</value>
+  </data>
+  <data name="addFolderButton" xml:space="preserve">
+    <value>Přidat složku…</value>
+  </data>
+  <data name="folderLastFullScan" xml:space="preserve">
+    <value>Poslední úplný sken</value>
+  </data>
+  <data name="folderNeverScanned" xml:space="preserve">
+    <value>Dosud neskenováno</value>
+  </data>
+  <data name="folderWatchEnabled" xml:space="preserve">
+    <value>Sledovat změny</value>
+  </data>
+  <data name="folderScanNow" xml:space="preserve">
+    <value>Skenovat teď</value>
+  </data>
+  <data name="folderVerifyAll" xml:space="preserve">
+    <value>Ověřit vše</value>
+  </data>
+  <data name="folderRulesTitle" xml:space="preserve">
+    <value>Pravidla složky</value>
+  </data>
+  <data name="folderIncludeExtensions" xml:space="preserve">
+    <value>Zahrnuté přípony</value>
+  </data>
+  <data name="folderIgnoreGlobs" xml:space="preserve">
+    <value>Ignorované vzory (jeden na řádek)</value>
+  </data>
+  <data name="folderMaxFileBytes" xml:space="preserve">
+    <value>Nejvýše bajtů souboru</value>
+  </data>
+  <data name="folderMaxOfficeBytes" xml:space="preserve">
+    <value>Nejvýše rozbalených bajtů Office</value>
+  </data>
+  <data name="folderMaxTextScalars" xml:space="preserve">
+    <value>Nejvýše znaků textu</value>
+  </data>
+  <data name="folderMaxPdfPages" xml:space="preserve">
+    <value>Nejvýše stran PDF</value>
+  </data>
+  <data name="folderMaxChunks" xml:space="preserve">
+    <value>Nejvýše pasáží na soubor</value>
+  </data>
+  <data name="folderMaxCells" xml:space="preserve">
+    <value>Nejvýše buněk tabulky</value>
+  </data>
+  <data name="folderEncodingFallback" xml:space="preserve">
+    <value>Náhradní kódování textu</value>
+  </data>
+  <data name="folderEncodingNone" xml:space="preserve">
+    <value>Pouze striktní UTF</value>
+  </data>
+  <data name="folderEncodingCp1250" xml:space="preserve">
+    <value>Windows-1250</value>
+  </data>
+  <data name="folderEncodingUsed" xml:space="preserve">
+    <value>Kódování</value>
+  </data>
+  <data name="folderRulesInvalid" xml:space="preserve">
+    <value>Zkontrolujte vzory, přípony a kladné limity.</value>
+  </data>
+  <data name="folderRemoveButton" xml:space="preserve">
+    <value>Odebrat z notebooku</value>
+  </data>
+  <data name="folderRemoveConfirm" xml:space="preserve">
+    <value>Odebrat tuto složku z notebooku?</value>
+  </data>
+  <data name="folderRemoveKeepsFiles" xml:space="preserve">
+    <value>Soubory na disku zůstanou zachovány.</value>
+  </data>
+  <data name="folderSearchable" xml:space="preserve">
+    <value>Prohledatelné</value>
+  </data>
+  <data name="folderNotSearchable" xml:space="preserve">
+    <value>Dosud neprohledatelné</value>
+  </data>
+  <data name="folderCurrent" xml:space="preserve">
+    <value>Aktuální</value>
+  </data>
+  <data name="folderRefreshPending" xml:space="preserve">
+    <value>Čeká na aktualizaci</value>
+  </data>
+  <data name="folderRefreshError" xml:space="preserve">
+    <value>Aktualizace selhala</value>
+  </data>
+  <data name="folderSkipped" xml:space="preserve">
+    <value>Přeskočené</value>
+  </data>
+  <data name="folderMissing" xml:space="preserve">
+    <value>Chybějící</value>
+  </data>
+  <data name="folderUnavailable" xml:space="preserve">
+    <value>Nedostupné</value>
+  </data>
+  <data name="folderAtLeast" xml:space="preserve">
+    <value>Alespoň</value>
+  </data>
+  <data name="folderOverlapError" xml:space="preserve">
+    <value>Tato složka se překrývá se složkou již přidanou do notebooku.</value>
+  </data>
+  <data name="folderReadError" xml:space="preserve">
+    <value>Složku nebo soubor se nepodařilo přečíst.</value>
+  </data>
+  <data name="folderLimitError" xml:space="preserve">
+    <value>Byl překročen limit extrakce.</value>
+  </data>
+  <data name="folderEncodingError" xml:space="preserve">
+    <value>Kódování textu není podporováno.</value>
+  </data>
+  <data name="folderDocumentError" xml:space="preserve">
+    <value>Dokument je poškozený nebo nepodporovaný.</value>
+  </data>
+  <data name="sourceErrorMissingPart" xml:space="preserve">
+    <value>Dokument je neúplný: chybí povinná část.</value>
+  </data>
+  <data name="sourceErrorDamaged" xml:space="preserve">
+    <value>Soubor je poškozený nebo nejde o platný dokument.</value>
+  </data>
+  <data name="sourceErrorNotDownloaded" xml:space="preserve">
+    <value>Soubor je jen v cloudovém úložišti a nepodařilo se ho stáhnout.</value>
+  </data>
+  <data name="scopeWholeNotebook" xml:space="preserve">
+    <value>Celý notebook</value>
+  </data>
+  <data name="scopeSelection" xml:space="preserve">
+    <value>Vybrané položky</value>
+  </data>
+  <data name="scopeFolders" xml:space="preserve">
+    <value>Složky</value>
+  </data>
+  <data name="scopeSourceSets" xml:space="preserve">
+    <value>Sady zdrojů</value>
+  </data>
+  <data name="scopeSources" xml:space="preserve">
+    <value>Jednotlivé zdroje</value>
+  </data>
+  <data name="scopeEmpty" xml:space="preserve">
+    <value>Nejsou vybrány žádné zdroje</value>
+  </data>
+  <data name="reindexButton" xml:space="preserve">
+    <value>Přeindexovat</value>
+  </data>
+  <data name="reindexProgress" xml:space="preserve">
+    <value>Průběh přeindexování</value>
+  </data>
+  <data name="reindexDiscovering" xml:space="preserve">
+    <value>Připravuje se nový index</value>
+  </data>
+  <data name="reindexPausedForChat" xml:space="preserve">
+    <value>Indexování na pozadí je pozastaveno kvůli chatu</value>
+  </data>
+  <data name="reindexFailed" xml:space="preserve">
+    <value>Přeindexování selhalo; stávající vyhledávání zůstává dostupné.</value>
+  </data>
+  <data name="reindexDualSpaceNote" xml:space="preserve">
+    <value>Stávající index zůstává dostupný během vytváření nového indexu. Dočasně je potřeba více místa na disku.</value>
+  </data>
+  <data name="reindexDiscard" xml:space="preserve">
+    <value>Zahodit nový index</value>
+  </data>
+  <data name="reindexRetry" xml:space="preserve">
+    <value>Zkusit přeindexování znovu</value>
+  </data>
+  <data name="chatOverviewToggle" xml:space="preserve">
+    <value>Přehled</value>
+  </data>
+  <data name="contextPreviewBeforeSend" xml:space="preserve">
+    <value>Zobrazit, co se pošle</value>
+  </data>
+  <data name="contextPreviewSent" xml:space="preserve">
+    <value>Zobrazit odeslaný kontext</value>
+  </data>
+  <data name="contextPreviewTitle" xml:space="preserve">
+    <value>Náhled kontextu</value>
+  </data>
+  <data name="contextPreviewPreparing" xml:space="preserve">
+    <value>Připravuji kontext…</value>
+  </data>
+  <data name="contextPreviewUnavailable" xml:space="preserve">
+    <value>Tento náhled kontextu už není v paměti.</value>
+  </data>
+  <data name="contextPreviewEstimatedTokens" xml:space="preserve">
+    <value>Odhad tokenů</value>
+  </data>
+  <data name="contextPreviewAssumedLimit" xml:space="preserve">
+    <value>Velikost kontextu předpokládaná aplikací</value>
+  </data>
+  <data name="contextPreviewMessages" xml:space="preserve">
+    <value>Logické zprávy</value>
+  </data>
+  <data name="contextPreviewWireOrder" xml:space="preserve">
+    <value>Pořadí odeslaných zpráv</value>
+  </data>
+  <data name="contextPreviewOptions" xml:space="preserve">
+    <value>Nastavení požadavku</value>
+  </data>
+  <data name="contextPreviewIncluded" xml:space="preserve">
+    <value>Zahrnutý obsah</value>
+  </data>
+  <data name="contextPreviewOmitted" xml:space="preserve">
+    <value>Vynechaný obsah</value>
+  </data>
+  <data name="contextPreviewCoverage" xml:space="preserve">
+    <value>Pokrytí rozsahu a dotazu</value>
+  </data>
+  <data name="contextPreviewRecalculate" xml:space="preserve">
+    <value>Přepočítat náhled</value>
+  </data>
+  <data name="contextPreviewClose" xml:space="preserve">
+    <value>Zavřít náhled</value>
+  </data>
+  <data name="contextTooSmall" xml:space="preserve">
+    <value>Kontext je příliš malý. Zvětšete ho nebo zkraťte instrukce.</value>
+  </data>
+  <data name="citationOpenOriginal" xml:space="preserve">
+    <value>Otevřít originál</value>
+  </data>
+  <data name="citationRevisionChanged" xml:space="preserve">
+    <value>Originál se od této odpovědi změnil.</value>
+  </data>
+  <data name="citationOriginalUnavailable" xml:space="preserve">
+    <value>Originál není dostupný.</value>
+  </data>
+  <data name="citationOriginalOutsideFolder" xml:space="preserve">
+    <value>Originál je mimo vybranou složku.</value>
+  </data>
+  <data name="contextOmittedEvidenceBudget" xml:space="preserve">
+    <value>Vyčerpán rozpočet důkazů</value>
+  </data>
+  <data name="contextOmittedTopK" xml:space="preserve">
+    <value>Dosažen limit pasáží</value>
+  </data>
+  <data name="contextOmittedHistoryBudget" xml:space="preserve">
+    <value>Celý tah konverzace se nevešel</value>
+  </data>
+  <data name="contextOmittedMapBudget" xml:space="preserve">
+    <value>Vyčerpán rozpočet mapy</value>
+  </data>
+  <data name="contextOmittedExternalBudget" xml:space="preserve">
+    <value>Doplňující kontext se nevešel</value>
+  </data>
+  <data name="contextOmittedTruncated" xml:space="preserve">
+    <value>Úryvek zkrácen na hranici věty</value>
+  </data>
+  <data name="contextOmittedDuplicate" xml:space="preserve">
+    <value>Duplicitní úryvek</value>
+  </data>
+  <data name="contextOmittedRevisionMismatch" xml:space="preserve">
+    <value>Jiná revize dokumentu</value>
+  </data>
+  <data name="contextOmittedNeighbourBudget" xml:space="preserve">
+    <value>Sousední úryvek se nevešel</value>
+  </data>
+  <data name="contextOmittedLegacyNoSpan" xml:space="preserve">
+    <value>Starší úryvek nemá údaje o pozici</value>
+  </data>
+  <data name="contextOmittedEmptySelection" xml:space="preserve">
+    <value>Nejsou vybrány žádné zdroje</value>
+  </data>
+  <data name="folderShowFiles" xml:space="preserve">
+    <value>Zobrazit soubory</value>
+  </data>
+  <data name="folderHideFiles" xml:space="preserve">
+    <value>Skrýt soubory</value>
+  </data>
+  <data name="folderFilesCount" xml:space="preserve">
+    <value>Soubory: {shown} / {total}</value>
+  </data>
+  <data name="folderLoadMoreFiles" xml:space="preserve">
+    <value>Načíst další soubory</value>
+  </data>
+  <data name="folderNoFiles" xml:space="preserve">
+    <value>Ze složky zatím nejsou žádné soubory</value>
+  </data>
+  <data name="sourceLanguageLabel" xml:space="preserve">
+    <value>Jazyk</value>
+  </data>
+  <data name="sourceLanguageMixed" xml:space="preserve">
+    <value>Více jazyků</value>
+  </data>
+  <data name="shellNewChat" xml:space="preserve">
+    <value>Nový chat</value>
+  </data>
+  <data name="shellSearch" xml:space="preserve">
+    <value>Hledat</value>
+  </data>
+  <data name="shellNewNotebook" xml:space="preserve">
+    <value>Nový notebook</value>
+  </data>
+  <data name="shellShowMore" xml:space="preserve">
+    <value>Zobrazit další ({0})</value>
+  </data>
+  <data name="shellShowLess" xml:space="preserve">
+    <value>Zobrazit méně</value>
+  </data>
+  <data name="shellUpdateAvailable" xml:space="preserve">
+    <value>Aktualizace k dispozici</value>
+  </data>
+  <data name="notebookInstructionsMenu" xml:space="preserve">
+    <value>Instrukce…</value>
+  </data>
+  <data name="deleteChat" xml:space="preserve">
+    <value>Smazat chat</value>
+  </data>
+  <data name="confirmDeleteChat" xml:space="preserve">
+    <value>Smazat tento chat i jeho zprávy?</value>
+  </data>
+  <data name="shellTogglePanel" xml:space="preserve">
+    <value>Zobrazit nebo skrýt panel</value>
+  </data>
+  <data name="shellMore" xml:space="preserve">
+    <value>Další</value>
+  </data>
+  <data name="panelContext" xml:space="preserve">
+    <value>Kontext</value>
+  </data>
+  <data name="panelNoteChat" xml:space="preserve">
+    <value>Chat k poznámce</value>
+  </data>
+  <data name="shellEmptyAppTitle" xml:space="preserve">
+    <value>Začni přidáním složky nebo vytvořením notebooku</value>
+  </data>
+  <data name="openFolderAsNotebook" xml:space="preserve">
+    <value>Otevřít složku jako notebook…</value>
+  </data>
+  <data name="shellBack" xml:space="preserve">
+    <value>Zpět</value>
+  </data>
+  <data name="close" xml:space="preserve">
+    <value>Zavřít</value>
+  </data>
+  <data name="chatEmptyTitle" xml:space="preserve">
+    <value>Na čem pracujeme?</value>
+  </data>
+  <data name="composerPlaceholder" xml:space="preserve">
+    <value>Zeptej se na cokoliv v notebooku…</value>
+  </data>
+  <data name="composerAdd" xml:space="preserve">
+    <value>Přidat</value>
+  </data>
+  <data name="composerAddFile" xml:space="preserve">
+    <value>Přidat soubor…</value>
+  </data>
+  <data name="composerAddUrl" xml:space="preserve">
+    <value>Přidat URL…</value>
+  </data>
+  <data name="composerWebSearch" xml:space="preserve">
+    <value>Hledat na webu</value>
+  </data>
+  <data name="composerOverviewMode" xml:space="preserve">
+    <value>Režim Přehled</value>
+  </data>
+  <data name="composerRunTool" xml:space="preserve">
+    <value>Spustit nástroj</value>
+  </data>
+  <data name="composerPreviewContext" xml:space="preserve">
+    <value>Náhled kontextu</value>
+  </data>
+  <data name="composerScope" xml:space="preserve">
+    <value>Rozsah</value>
+  </data>
+  <data name="composerModel" xml:space="preserve">
+    <value>Model</value>
+  </data>
+  <data name="composerRegenerateWith" xml:space="preserve">
+    <value>Přegenerovat s</value>
+  </data>
+  <data name="composerModelSettings" xml:space="preserve">
+    <value>Nastavení modelu…</value>
+  </data>
+  <data name="composerEditing" xml:space="preserve">
+    <value>Upravuješ poslední zprávu</value>
+  </data>
+  <data name="messageCopy" xml:space="preserve">
+    <value>Kopírovat</value>
+  </data>
+  <data name="chatRetry" xml:space="preserve">
+    <value>Zkusit znovu</value>
+  </data>
+  <data name="chatReplyNoteTitle" xml:space="preserve">
+    <value>Odpověď z chatu — {0}</value>
+  </data>
+  <data name="noteSavedNotice" xml:space="preserve">
+    <value>Uloženo jako poznámka</value>
+  </data>
+  <data name="openNote" xml:space="preserve">
+    <value>Otevřít poznámku</value>
+  </data>
+  <data name="chooseNotebook" xml:space="preserve">
+    <value>Notebook</value>
+  </data>
+  <data name="personaChipNone" xml:space="preserve">
+    <value>Bez persony</value>
+  </data>
+  <data name="sourcesAddText" xml:space="preserve">
+    <value>Přidat text…</value>
+  </data>
+  <data name="folderSummaryFiles" xml:space="preserve">
+    <value>Soubory: {0}</value>
+  </data>
+  <data name="folderSummaryErrors" xml:space="preserve">
+    <value>Chyby: {0}</value>
+  </data>
+  <data name="notesSearchPlaceholder" xml:space="preserve">
+    <value>Hledat v poznámkách</value>
+  </data>
+  <data name="toolHistory" xml:space="preserve">
+    <value>Historie nástrojů</value>
+  </data>
+  <data name="contextPanelHint" xml:space="preserve">
+    <value>Napiš otázku a tlačítkem s okem zobraz, co se pošle.</value>
+  </data>
+  <data name="contextPanelDraft" xml:space="preserve">
+    <value>Další zpráva</value>
+  </data>
+  <data name="contextPanelBackToDraft" xml:space="preserve">
+    <value>Zobrazit další zprávu</value>
+  </data>
+  <data name="citationsPanelEmpty" xml:space="preserve">
+    <value>Klikni na číslo citace v odpovědi a uvidíš její zdroj.</value>
+  </data>
+  <data name="citationPage" xml:space="preserve">
+    <value>s. {0}</value>
+  </data>
+  <data name="settingsGeneral" xml:space="preserve">
+    <value>Obecné</value>
+  </data>
+  <data name="settingsModelsLimits" xml:space="preserve">
+    <value>Modely a limity</value>
+  </data>
+  <data name="settingsIndexing" xml:space="preserve">
+    <value>Indexace</value>
+  </data>
+  <data name="settingsTools" xml:space="preserve">
+    <value>Nástroje</value>
+  </data>
+  <data name="settingsAbout" xml:space="preserve">
+    <value>O aplikaci</value>
+  </data>
+  <data name="webSearchToggle" xml:space="preserve">
+    <value>Povolit hledání na webu</value>
+  </data>
+  <data name="toolScopeSource" xml:space="preserve">
+    <value>Jeden zdroj</value>
+  </data>
+  <data name="settingsUpdates" xml:space="preserve">
+    <value>Aktualizace</value>
+  </data>
+  <data name="settingsLimits" xml:space="preserve">
+    <value>Limity kontextu</value>
+  </data>
+  <data name="aboutLicense" xml:space="preserve">
+    <value>Licence</value>
+  </data>
+  <data name="aboutNotice" xml:space="preserve">
+    <value>Licence třetích stran</value>
+  </data>
+  <data name="aboutSourceCode" xml:space="preserve">
+    <value>Zdrojový kód</value>
+  </data>
+  <data name="aboutCredits" xml:space="preserve">
+    <value>S ♥ vytvořil Lukáš Oplt</value>
+  </data>
+  <data name="toolScope" xml:space="preserve">
+    <value>Rozsah</value>
+  </data>
+  <data name="toolsPickTemplate" xml:space="preserve">
+    <value>Vyber nebo vytvoř vlastní šablonu</value>
+  </data>
+  <data name="documentExport" xml:space="preserve">
+    <value>Exportovat</value>
+  </data>
+  <data name="renameChat" xml:space="preserve">
+    <value>Přejmenovat</value>
+  </data>
+  <data name="renameChatTitle" xml:space="preserve">
+    <value>Přejmenovat chat</value>
+  </data>
+  <data name="chatStopButton" xml:space="preserve">
+    <value>Zastavit</value>
+  </data>
+  <data name="chatStopped" xml:space="preserve">
+    <value>Zastaveno</value>
+  </data>
+  <data name="indexingScanning" xml:space="preserve">
+    <value>Kontroluji složku… nalezeno souborů: {count}</value>
+  </data>
+  <data name="indexingExtracting" xml:space="preserve">
+    <value>Zpracovávám soubory {done} / {total}</value>
+  </data>
+  <data name="indexingEmbedding" xml:space="preserve">
+    <value>Indexuji úseky {done} / {total}</value>
+  </data>
+  <data name="indexingPreparing" xml:space="preserve">
+    <value>Připravuji index…</value>
+  </data>
+  <data name="indexingRetrying" xml:space="preserve">
+    <value>Poskytovatel embeddingů není dostupný — další pokus za {seconds} s</value>
+  </data>
+  <data name="indexingRetryNow" xml:space="preserve">
+    <value>Zkusit hned</value>
+  </data>
+  <data name="indexingBlockedNoModel" xml:space="preserve">
+    <value>Není nastavený model pro embeddingy; funguje jen fulltextové vyhledávání.</value>
+  </data>
+  <data name="indexingBlockedProviderDisabled" xml:space="preserve">
+    <value>Poskytovatel embeddingů je vypnutý; funguje jen fulltextové vyhledávání.</value>
+  </data>
+  <data name="indexingBlockedConsent" xml:space="preserve">
+    <value>Poskytovatel embeddingů potřebuje před indexováním váš souhlas.</value>
+  </data>
+  <data name="indexingBlockedCredential" xml:space="preserve">
+    <value>API klíč poskytovatele embeddingů se nepodařilo načíst.</value>
+  </data>
+  <data name="indexingFailed" xml:space="preserve">
+    <value>Indexování selhalo ({code})</value>
+  </data>
+  <data name="indexingRuntimeFailed" xml:space="preserve">
+    <value>Indexování na pozadí se nepodařilo spustit ({code})</value>
+  </data>
+  <data name="indexingOpenSettings" xml:space="preserve">
+    <value>Otevřít nastavení</value>
+  </data>
+  <data name="indexingReady" xml:space="preserve">
+    <value>Prohledávatelné · souborů: {count}</value>
+  </data>
+  <data name="indexingLexicalOnly" xml:space="preserve">
+    <value>Jen fulltextové vyhledávání</value>
+  </data>
+  <data name="indexingBuildIndex" xml:space="preserve">
+    <value>Vytvořit index</value>
+  </data>
+  <data name="indexingSourceErrors" xml:space="preserve">
+    <value>Nepodařilo se přečíst souborů: {count}</value>
+  </data>
+  <data name="folderChecking" xml:space="preserve">
+    <value>Kontroluji…</value>
+  </data>
+  <data name="folderNoChanges" xml:space="preserve">
+    <value>Beze změn · aktuálních souborů: {count}</value>
+  </data>
+  <data name="folderChangedFiles" xml:space="preserve">
+    <value>Změněných souborů: {count}</value>
+  </data>
+  <data name="indexingExtractingSlowed" xml:space="preserve">
+    <value>Zpracovávám soubory {done} / {total} · zpomaleno, systému dochází paměť</value>
+  </data>
+  <data name="indexingExtractingPaused" xml:space="preserve">
+    <value>Pozastaveno: systému dochází paměť · soubory {done} / {total}</value>
+  </data>
+  <data name="indexingWithScan" xml:space="preserve">
+    <value>{status} · kontroluji složku…</value>
+  </data>
+  <data name="indexingSourceErrorsGaveUp" xml:space="preserve">
+    <value>Nepodařilo se přečíst souborů: {count} (vzdáno po 3 pokusech)</value>
+  </data>
+  <data name="indexingRetryAllFailed" xml:space="preserve">
+    <value>Zkusit znovu vše neúspěšné</value>
+  </data>
+  <data name="sourceRetryButton" xml:space="preserve">
+    <value>Zkusit znovu</value>
+  </data>
+  <data name="sourceGaveUp" xml:space="preserve">
+    <value>Vzdáno po 3 pokusech</value>
+  </data>
+  <data name="contextPreviewSetContextSize" xml:space="preserve">
+    <value>Nastavit velikost kontextu</value>
+  </data>
+  <data name="providerPresetLabel" xml:space="preserve">
+    <value>Předvolba</value>
+  </data>
+  <data name="providerPresetCustom" xml:space="preserve">
+    <value>Vlastní</value>
+  </data>
+  <data name="providerPresetLocalHelp" xml:space="preserve">
+    <value>Spusťte místní server a ověřte kořen API. Klíč API je volitelný.</value>
+  </data>
+  <data name="providerPresetRemoteHelp" xml:space="preserve">
+    <value>Zadejte klíč API a ověřte kořen API.</value>
+  </data>
+  <data name="providerPresetCustomHelp" xml:space="preserve">
+    <value>Zadejte přesný kořen API včetně verze a cesty proxy.</value>
+  </data>
+  <data name="providerRefreshModels" xml:space="preserve">
+    <value>Obnovit modely</value>
+  </data>
+  <data name="providerManualModelId" xml:space="preserve">
+    <value>ID modelu</value>
+  </data>
+  <data name="providerApplyModel" xml:space="preserve">
+    <value>Použít ID modelu</value>
+  </data>
+  <data name="providerListingVerified" xml:space="preserve">
+    <value>Seznam modelů byl ověřen. Generování nebylo testováno.</value>
+  </data>
+  <data name="providerListingUnsupported" xml:space="preserve">
+    <value>Seznam modelů není dostupný; generování nebylo ověřeno. Zadejte ID modelu ručně.</value>
+  </data>
+  <data name="providerRuntimeContext" xml:space="preserve">
+    <value>Použitý kontext</value>
+  </data>
+  <data name="providerMaxOutputTokens" xml:space="preserve">
+    <value>Maximum tokenů odpovědi</value>
+  </data>
+  <data name="providerContextWindow" xml:space="preserve">
+    <value>Limit kontextu modelu</value>
+  </data>
+  <data name="providerContextUnknown" xml:space="preserve">
+    <value>Neznámý</value>
+  </data>
+  <data name="providerLimitsAssumption" xml:space="preserve">
+    <value>Předpoklad aplikace</value>
+  </data>
+  <data name="providerLimitsUserOverride" xml:space="preserve">
+    <value>Uživatelské nastavení</value>
+  </data>
+  <data name="providerLimitsSave" xml:space="preserve">
+    <value>Uložit limity</value>
+  </data>
+  <data name="providerLimitsReset" xml:space="preserve">
+    <value>Obnovit automatické nastavení</value>
+  </data>
+  <data name="providerLimitsInvalid" xml:space="preserve">
+    <value>Zadejte kladná celá čísla. Maximum odpovědi musí být menší než použitý kontext, který nesmí překročit známý limit modelu.</value>
+  </data>
+  <data name="providerInvalidRoot" xml:space="preserve">
+    <value>Zadejte kořen API HTTP nebo HTTPS bez přihlašovacích údajů, dotazu a fragmentu.</value>
+  </data>
+  <data name="providerContextTooLong" xml:space="preserve">
+    <value>Poskytovatel odmítl délku požadavku. Snižte použitý kontext.</value>
+  </data>
+  <data name="providerEmbeddingSelectionConverted" xml:space="preserve">
+    <value>Předchozí poskytovatel embeddingů podporuje pouze chat. Embeddingy nyní používají místní Ollamu (nomic-embed-text).</value>
+  </data>
+  <data name="providerConnectionFailed" xml:space="preserve">
+    <value>K poskytovateli se nepodařilo připojit.</value>
+  </data>
+  <data name="providerResponseInvalid" xml:space="preserve">
+    <value>Poskytovatel vrátil neočekávanou odpověď.</value>
+  </data>
+  <data name="providerRequestFailed" xml:space="preserve">
+    <value>Požadavek poskytovateli selhal.</value>
+  </data>
+  <data name="providerSelectionUnavailable" xml:space="preserve">
+    <value>V Nastavení vyberte povoleného poskytovatele.</value>
+  </data>
+  <data name="providerEndpointUnsupported" xml:space="preserve">
+    <value>Tento poskytovatel nepodporuje požadovanou operaci.</value>
+  </data>
+</root>
